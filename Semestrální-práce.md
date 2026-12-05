@@ -1,4 +1,4 @@
-**1) Úvod **
+1) Úvod 
 
 Tato seminární práce se zabývá návrhem a tvorbou počítačového programu, konkrétně Pexeso. Jedná se o oblíbenou paměťovou hru, jejímž hlavním cílem je hledání dvojic stejných symbolů.
 
